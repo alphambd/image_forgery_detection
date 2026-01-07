@@ -14,5 +14,5 @@ Détection et segmentation au pixel des falsifications dans les images scientifi
 
 ## Installation
 ```bash
-git clone https://github.com/tonnom/image_forgery_detection.git
+git clone https://github.com/alphambd/image_forgery_detection.git
 cd projet-falsification-images
