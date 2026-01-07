@@ -1,5 +1,5 @@
 # Projet Deep Learning II - Détection de Falsification d'Images
-image_forgery_detection
+( image_forgery_detection )
 
 
 ## Objectif
@@ -8,7 +8,7 @@ Détection et segmentation au pixel des falsifications dans les images scientifi
 ## Structure
 - `src/` : Code source Python
 - `notebooks/` : Explorations et expériences
-- `data/` : Dataset (à télécharger séparément)
+- `data/` : Dataset 
 - `models/` : Modèles entraînés
 - `results/` : Résultats et visualisations
 
